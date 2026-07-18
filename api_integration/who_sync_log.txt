@@ -1,0 +1,60 @@
+[2026-06-27 01:22:11] --- Sync started ---
+[2026-06-27 01:26:51] --- Sync started ---
+[2026-06-27 01:26:58] Sync complete: 0 inserted, 0 duplicates skipped, 50 invalid skipped.
+[2026-06-27 01:32:52] --- Sync started ---
+[2026-06-27 01:32:59] Sync complete: 0 inserted, 0 duplicates skipped, 50 invalid skipped.
+[2026-06-27 01:33:48] --- Sync started ---
+[2026-06-27 01:33:53] Inserted: [low] Nipah virus disease - India (Unspecified region)
+[2026-06-27 01:33:53] Inserted: [low] Yellow fever - Global (Unspecified region)
+[2026-06-27 01:33:53] Inserted: [high] Ebola disease caused by Bundibugyo virus, Democratic Republic of the Congo & Uganda (Uganda)
+[2026-06-27 01:33:53] Inserted: [high] Ebola disease caused by Bundibugyo virus, Democratic Republic of the Congo & Uganda (Uganda)
+[2026-06-27 01:33:53] Inserted: [high] Ebola disease caused by Bundibugyo virus, Democratic Republic of the Congo & Uganda (Uganda)
+[2026-06-27 01:33:53] Inserted: [high] Ebola disease caused by Bundibugyo virus, Democratic Republic of the Congo & Uganda (Uganda)
+[2026-06-27 01:33:53] Inserted: [low] Hantavirus outbreak linked to cruise ship travel, Multi-locations (Unspecified region)
+[2026-06-27 01:33:53] Inserted: [high] Ebola disease caused by Bundibugyo virus – Democratic Republic of the Congo (Uganda)
+[2026-06-27 01:33:54] Inserted: [high] Ebola disease caused by Bundibugyo virus, Democratic Republic of the Congo & Uganda (Uganda)
+[2026-06-27 01:33:54] Inserted: [low] Hantavirus cluster linked to cruise ship travel, Multi-country (Unspecified region)
+[2026-06-27 01:33:54] Inserted: [low] Hantavirus cluster linked to cruise ship travel, Multi-country (Unspecified region)
+[2026-06-27 01:33:54] Inserted: [low] Hantavirus cluster linked to cruise ship travel, Multi-country (Unspecified region)
+[2026-06-27 01:33:54] Inserted: [low] Measles - Bangladesh (Unspecified region)
+[2026-06-27 01:33:54] Inserted: [low] Avian Influenza A(H9N2) - Italy (Unspecified region)
+[2026-06-27 01:33:54] Sync complete: 14 inserted, 0 duplicates skipped, 11 invalid skipped.
+[2026-06-27 01:41:03] --- Sync started ---
+[2026-06-27 01:41:05] Inserted: [low] Nipah virus disease - India (Unspecified region)
+[2026-06-27 01:41:05] Inserted: [low] Yellow fever - Global (Unspecified region)
+[2026-06-27 01:41:05] Inserted: [high] Ebola disease caused by Bundibugyo virus, Democratic Republic of the Congo & Uganda (Uganda)
+[2026-06-27 01:41:06] Inserted: [high] Ebola disease caused by Bundibugyo virus, Democratic Republic of the Congo & Uganda (Uganda)
+[2026-06-27 01:41:06] Inserted: [high] Ebola disease caused by Bundibugyo virus, Democratic Republic of the Congo & Uganda (Uganda)
+[2026-06-27 01:41:06] Inserted: [high] Ebola disease caused by Bundibugyo virus, Democratic Republic of the Congo & Uganda (Uganda)
+[2026-06-27 01:41:06] Inserted: [low] Hantavirus outbreak linked to cruise ship travel, Multi-locations (Unspecified region)
+[2026-06-27 01:41:06] Inserted: [high] Ebola disease caused by Bundibugyo virus – Democratic Republic of the Congo (Uganda)
+[2026-06-27 01:41:06] Inserted: [high] Ebola disease caused by Bundibugyo virus, Democratic Republic of the Congo & Uganda (Uganda)
+[2026-06-27 01:41:06] Inserted: [low] Hantavirus cluster linked to cruise ship travel, Multi-country (Unspecified region)
+[2026-06-27 01:41:06] Inserted: [low] Hantavirus cluster linked to cruise ship travel, Multi-country (Unspecified region)
+[2026-06-27 01:41:06] Inserted: [low] Hantavirus cluster linked to cruise ship travel, Multi-country (Unspecified region)
+[2026-06-27 01:41:06] Inserted: [low] Measles - Bangladesh (Unspecified region)
+[2026-06-27 01:41:06] Inserted: [low] Avian Influenza A(H9N2) - Italy (Unspecified region)
+[2026-06-27 01:41:06] Sync complete: 14 inserted, 0 duplicates skipped, 11 invalid skipped.
+[2026-06-27 23:00:01] --- Sync started ---
+[2026-06-27 23:00:16] cURL error: Operation timed out after 15001 milliseconds with 0 bytes received
+[2026-06-27 23:00:16] Sync aborted: could not retrieve usable data from WHO API.
+[2026-06-30 23:00:03] --- Sync started ---
+[2026-06-30 23:00:18] cURL error: Operation timed out after 15000 milliseconds with 556350 bytes received
+[2026-06-30 23:00:18] Sync aborted: could not retrieve usable data from WHO API.
+[2026-07-01 11:00:01] --- Sync started ---
+[2026-07-01 11:00:16] cURL error: Operation timed out after 15000 milliseconds with 564030 bytes received
+[2026-07-01 11:00:16] Sync aborted: could not retrieve usable data from WHO API.
+[2026-07-02 16:48:02] --- Sync started ---
+[2026-07-02 16:48:10] Sync complete: 0 inserted, 14 duplicates skipped, 11 invalid skipped.
+[2026-07-02 16:50:01] --- Sync started ---
+[2026-07-02 16:50:04] Sync complete: 0 inserted, 14 duplicates skipped, 11 invalid skipped.
+[2026-07-02 16:52:01] --- Sync started ---
+[2026-07-02 16:52:12] Sync complete: 0 inserted, 14 duplicates skipped, 11 invalid skipped.
+[2026-07-02 16:54:01] --- Sync started ---
+[2026-07-02 16:54:05] Sync complete: 0 inserted, 14 duplicates skipped, 11 invalid skipped.
+[2026-07-02 16:56:01] --- Sync started ---
+[2026-07-02 16:56:05] --- Sync started ---
+[2026-07-02 16:56:09] Sync complete: 0 inserted, 14 duplicates skipped, 11 invalid skipped.
+[2026-07-02 16:56:14] Sync complete: 0 inserted, 14 duplicates skipped, 11 invalid skipped.
+[2026-07-02 17:00:01] --- Sync started ---
+[2026-07-02 17:00:09] Sync complete: 0 inserted, 14 duplicates skipped, 11 invalid skipped.

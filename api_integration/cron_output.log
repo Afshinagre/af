@@ -1,0 +1,93 @@
+PHP Fatal error:  Uncaught mysqli_sql_exception: Connection refused in /opt/lampp/htdocs/AfyaLink/config/database.php:7
+Stack trace:
+#0 /opt/lampp/htdocs/AfyaLink/config/database.php(7): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'afyalink_db')
+#1 /opt/lampp/htdocs/AfyaLink/api_integration/fetch_who_alerts.php(28): require_once('/opt/lampp/htdo...')
+#2 {main}
+  thrown in /opt/lampp/htdocs/AfyaLink/config/database.php on line 7
+PHP Fatal error:  Uncaught mysqli_sql_exception: Connection refused in /opt/lampp/htdocs/AfyaLink/config/database.php:7
+Stack trace:
+#0 /opt/lampp/htdocs/AfyaLink/config/database.php(7): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'afyalink_db')
+#1 /opt/lampp/htdocs/AfyaLink/api_integration/fetch_who_alerts.php(28): require_once('/opt/lampp/htdo...')
+#2 {main}
+  thrown in /opt/lampp/htdocs/AfyaLink/config/database.php on line 7
+PHP Warning:  Undefined array key "SERVER_NAME" in /opt/lampp/htdocs/AfyaLink/config/database.php on line 15
+PHP Warning:  Undefined array key "SERVER_NAME" in /opt/lampp/htdocs/AfyaLink/config/database.php on line 16
+PHP Warning:  mysqli::__construct(): php_network_getaddresses: getaddrinfo for sqlXXX.infinityfree.com failed: Temporary failure in name resolution in /opt/lampp/htdocs/AfyaLink/config/database.php on line 36
+PHP Fatal error:  Uncaught mysqli_sql_exception: php_network_getaddresses: getaddrinfo for sqlXXX.infinityfree.com failed: Temporary failure in name resolution in /opt/lampp/htdocs/AfyaLink/config/database.php:36
+Stack trace:
+#0 /opt/lampp/htdocs/AfyaLink/config/database.php(36): mysqli->__construct('sqlXXX.infinity...', 'if0_42341944_us...', Object(SensitiveParameterValue), 'if0_42341944_af...')
+#1 /opt/lampp/htdocs/AfyaLink/api_integration/fetch_who_alerts.php(28): require_once('/opt/lampp/htdo...')
+#2 {main}
+  thrown in /opt/lampp/htdocs/AfyaLink/config/database.php on line 36
+PHP Warning:  Undefined array key "SERVER_NAME" in /opt/lampp/htdocs/AfyaLink/config/database.php on line 15
+PHP Warning:  Undefined array key "SERVER_NAME" in /opt/lampp/htdocs/AfyaLink/config/database.php on line 16
+PHP Warning:  mysqli::__construct(): php_network_getaddresses: getaddrinfo for sqlXXX.infinityfree.com failed: No address associated with hostname in /opt/lampp/htdocs/AfyaLink/config/database.php on line 36
+PHP Fatal error:  Uncaught mysqli_sql_exception: php_network_getaddresses: getaddrinfo for sqlXXX.infinityfree.com failed: No address associated with hostname in /opt/lampp/htdocs/AfyaLink/config/database.php:36
+Stack trace:
+#0 /opt/lampp/htdocs/AfyaLink/config/database.php(36): mysqli->__construct('sqlXXX.infinity...', 'if0_42341944_us...', Object(SensitiveParameterValue), 'if0_42341944_af...')
+#1 /opt/lampp/htdocs/AfyaLink/api_integration/fetch_who_alerts.php(28): require_once('/opt/lampp/htdo...')
+#2 {main}
+  thrown in /opt/lampp/htdocs/AfyaLink/config/database.php on line 36
+PHP Warning:  Undefined array key "SERVER_NAME" in /opt/lampp/htdocs/AfyaLink/config/database.php on line 15
+PHP Warning:  Undefined array key "SERVER_NAME" in /opt/lampp/htdocs/AfyaLink/config/database.php on line 16
+PHP Warning:  mysqli::__construct(): php_network_getaddresses: getaddrinfo for sqlXXX.infinityfree.com failed: No address associated with hostname in /opt/lampp/htdocs/AfyaLink/config/database.php on line 36
+PHP Fatal error:  Uncaught mysqli_sql_exception: php_network_getaddresses: getaddrinfo for sqlXXX.infinityfree.com failed: No address associated with hostname in /opt/lampp/htdocs/AfyaLink/config/database.php:36
+Stack trace:
+#0 /opt/lampp/htdocs/AfyaLink/config/database.php(36): mysqli->__construct('sqlXXX.infinity...', 'if0_42341944_us...', Object(SensitiveParameterValue), 'if0_42341944_af...')
+#1 /opt/lampp/htdocs/AfyaLink/api_integration/fetch_who_alerts.php(28): require_once('/opt/lampp/htdo...')
+#2 {main}
+  thrown in /opt/lampp/htdocs/AfyaLink/config/database.php on line 36
+PHP Warning:  Undefined array key "SERVER_NAME" in /opt/lampp/htdocs/AfyaLink/config/database.php on line 15
+PHP Warning:  Undefined array key "SERVER_NAME" in /opt/lampp/htdocs/AfyaLink/config/database.php on line 16
+PHP Warning:  mysqli::__construct(): php_network_getaddresses: getaddrinfo for sqlXXX.infinityfree.com failed: Temporary failure in name resolution in /opt/lampp/htdocs/AfyaLink/config/database.php on line 36
+PHP Fatal error:  Uncaught mysqli_sql_exception: php_network_getaddresses: getaddrinfo for sqlXXX.infinityfree.com failed: Temporary failure in name resolution in /opt/lampp/htdocs/AfyaLink/config/database.php:36
+Stack trace:
+#0 /opt/lampp/htdocs/AfyaLink/config/database.php(36): mysqli->__construct('sqlXXX.infinity...', 'if0_42341944_us...', Object(SensitiveParameterValue), 'if0_42341944_af...')
+#1 /opt/lampp/htdocs/AfyaLink/api_integration/fetch_who_alerts.php(28): require_once('/opt/lampp/htdo...')
+#2 {main}
+  thrown in /opt/lampp/htdocs/AfyaLink/config/database.php on line 36
+PHP Warning:  Undefined array key "SERVER_NAME" in /opt/lampp/htdocs/AfyaLink/config/database.php on line 15
+PHP Warning:  Undefined array key "SERVER_NAME" in /opt/lampp/htdocs/AfyaLink/config/database.php on line 16
+PHP Warning:  mysqli::__construct(): php_network_getaddresses: getaddrinfo for sqlXXX.infinityfree.com failed: No address associated with hostname in /opt/lampp/htdocs/AfyaLink/config/database.php on line 36
+PHP Fatal error:  Uncaught mysqli_sql_exception: php_network_getaddresses: getaddrinfo for sqlXXX.infinityfree.com failed: No address associated with hostname in /opt/lampp/htdocs/AfyaLink/config/database.php:36
+Stack trace:
+#0 /opt/lampp/htdocs/AfyaLink/config/database.php(36): mysqli->__construct('sqlXXX.infinity...', 'if0_42341944_us...', Object(SensitiveParameterValue), 'if0_42341944_af...')
+#1 /opt/lampp/htdocs/AfyaLink/api_integration/fetch_who_alerts.php(28): require_once('/opt/lampp/htdo...')
+#2 {main}
+  thrown in /opt/lampp/htdocs/AfyaLink/config/database.php on line 36
+PHP Warning:  Undefined array key "SERVER_NAME" in /opt/lampp/htdocs/AfyaLink/config/database.php on line 15
+PHP Warning:  Undefined array key "SERVER_NAME" in /opt/lampp/htdocs/AfyaLink/config/database.php on line 16
+PHP Warning:  mysqli::__construct(): php_network_getaddresses: getaddrinfo for sqlXXX.infinityfree.com failed: No address associated with hostname in /opt/lampp/htdocs/AfyaLink/config/database.php on line 36
+PHP Fatal error:  Uncaught mysqli_sql_exception: php_network_getaddresses: getaddrinfo for sqlXXX.infinityfree.com failed: No address associated with hostname in /opt/lampp/htdocs/AfyaLink/config/database.php:36
+Stack trace:
+#0 /opt/lampp/htdocs/AfyaLink/config/database.php(36): mysqli->__construct('sqlXXX.infinity...', 'if0_42341944_us...', Object(SensitiveParameterValue), 'if0_42341944_af...')
+#1 /opt/lampp/htdocs/AfyaLink/api_integration/fetch_who_alerts.php(28): require_once('/opt/lampp/htdo...')
+#2 {main}
+  thrown in /opt/lampp/htdocs/AfyaLink/config/database.php on line 36
+PHP Warning:  Undefined array key "SERVER_NAME" in /opt/lampp/htdocs/AfyaLink/config/database.php on line 15
+PHP Warning:  Undefined array key "SERVER_NAME" in /opt/lampp/htdocs/AfyaLink/config/database.php on line 16
+PHP Warning:  mysqli::__construct(): php_network_getaddresses: getaddrinfo for sqlXXX.infinityfree.com failed: No address associated with hostname in /opt/lampp/htdocs/AfyaLink/config/database.php on line 36
+PHP Fatal error:  Uncaught mysqli_sql_exception: php_network_getaddresses: getaddrinfo for sqlXXX.infinityfree.com failed: No address associated with hostname in /opt/lampp/htdocs/AfyaLink/config/database.php:36
+Stack trace:
+#0 /opt/lampp/htdocs/AfyaLink/config/database.php(36): mysqli->__construct('sqlXXX.infinity...', 'if0_42341944_us...', Object(SensitiveParameterValue), 'if0_42341944_af...')
+#1 /opt/lampp/htdocs/AfyaLink/api_integration/fetch_who_alerts.php(28): require_once('/opt/lampp/htdo...')
+#2 {main}
+  thrown in /opt/lampp/htdocs/AfyaLink/config/database.php on line 36
+PHP Warning:  Undefined array key "SERVER_NAME" in /opt/lampp/htdocs/AfyaLink/config/database.php on line 15
+PHP Warning:  Undefined array key "SERVER_NAME" in /opt/lampp/htdocs/AfyaLink/config/database.php on line 16
+PHP Warning:  mysqli::__construct(): php_network_getaddresses: getaddrinfo for sqlXXX.infinityfree.com failed: No address associated with hostname in /opt/lampp/htdocs/AfyaLink/config/database.php on line 36
+PHP Fatal error:  Uncaught mysqli_sql_exception: php_network_getaddresses: getaddrinfo for sqlXXX.infinityfree.com failed: No address associated with hostname in /opt/lampp/htdocs/AfyaLink/config/database.php:36
+Stack trace:
+#0 /opt/lampp/htdocs/AfyaLink/config/database.php(36): mysqli->__construct('sqlXXX.infinity...', 'if0_42341944_us...', Object(SensitiveParameterValue), 'if0_42341944_af...')
+#1 /opt/lampp/htdocs/AfyaLink/api_integration/fetch_who_alerts.php(28): require_once('/opt/lampp/htdo...')
+#2 {main}
+  thrown in /opt/lampp/htdocs/AfyaLink/config/database.php on line 36
+PHP Warning:  Undefined array key "SERVER_NAME" in /opt/lampp/htdocs/AfyaLink/config/database.php on line 15
+PHP Warning:  Undefined array key "SERVER_NAME" in /opt/lampp/htdocs/AfyaLink/config/database.php on line 16
+PHP Warning:  mysqli::__construct(): php_network_getaddresses: getaddrinfo for sqlXXX.infinityfree.com failed: No address associated with hostname in /opt/lampp/htdocs/AfyaLink/config/database.php on line 36
+PHP Fatal error:  Uncaught mysqli_sql_exception: php_network_getaddresses: getaddrinfo for sqlXXX.infinityfree.com failed: No address associated with hostname in /opt/lampp/htdocs/AfyaLink/config/database.php:36
+Stack trace:
+#0 /opt/lampp/htdocs/AfyaLink/config/database.php(36): mysqli->__construct('sqlXXX.infinity...', 'if0_42341944_us...', Object(SensitiveParameterValue), 'if0_42341944_af...')
+#1 /opt/lampp/htdocs/AfyaLink/api_integration/fetch_who_alerts.php(28): require_once('/opt/lampp/htdo...')
+#2 {main}
+  thrown in /opt/lampp/htdocs/AfyaLink/config/database.php on line 36
